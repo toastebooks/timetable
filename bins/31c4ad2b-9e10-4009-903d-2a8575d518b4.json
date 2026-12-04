@@ -12,21 +12,21 @@
       "end": "09:35",
       "subject": "Mathematik",
       "room": "139",
-      "kind": null
+      "kind": "changed"
     },
     {
       "start": "09:50",
       "end": "10:35",
       "subject": "Englisch",
       "room": "138",
-      "kind": null
+      "kind": "changed"
     },
     {
       "start": "10:35",
       "end": "11:20",
       "subject": "Englisch",
       "room": "138",
-      "kind": null
+      "kind": "changed"
     },
     {
       "start": "11:35",
@@ -40,7 +40,7 @@
       "end": "13:00",
       "subject": "Fransösisch",
       "room": "241",
-      "kind": null
+      "kind": "changed"
     },
     {
       "start": "13:00",
