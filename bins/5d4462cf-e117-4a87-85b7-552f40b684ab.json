@@ -19,14 +19,14 @@
       "end": "10:35",
       "subject": "Englisch",
       "room": "138",
-      "kind": "changed"
+      "kind": null
     },
     {
       "start": "10:35",
       "end": "11:20",
       "subject": "Englisch",
       "room": "138",
-      "kind": "changed"
+      "kind": null
     },
     {
       "start": "11:35",
@@ -119,14 +119,14 @@
       "end": "13:45",
       "subject": "Sport",
       "room": "TH1",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "13:45",
       "end": "14:30",
       "subject": "Sport",
       "room": "TH1",
-      "kind": null
+      "kind": "cancelled"
     }
   ],
   "Wednesday": [
