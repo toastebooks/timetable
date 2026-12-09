@@ -77,14 +77,14 @@
       "end": "08:50",
       "subject": "Englisch",
       "room": "138",
-      "kind": "changed"
+      "kind": null
     },
     {
       "start": "08:50",
       "end": "09:35",
       "subject": "Englisch",
       "room": "138",
-      "kind": "changed"
+      "kind": null
     },
     {
       "start": "09:50",
@@ -119,14 +119,14 @@
       "end": "13:45",
       "subject": "Sport",
       "room": "TH1",
-      "kind": "cancelled"
+      "kind": null
     },
     {
       "start": "13:45",
       "end": "14:30",
       "subject": "Sport",
       "room": "TH1",
-      "kind": "cancelled"
+      "kind": null
     }
   ],
   "Wednesday": [
@@ -247,8 +247,8 @@
     {
       "start": "13:00",
       "end": "13:45",
-      "subject": "Nachhilfe",
-      "room": "",
+      "subject": "CAE",
+      "room": "138",
       "kind": null
     },
     {
