@@ -228,7 +228,7 @@
       "end": "11:20",
       "subject": "Fransösisch",
       "room": "225",
-      "kind": null
+      "kind": "changed"
     },
     {
       "start": "11:35",
@@ -242,7 +242,7 @@
       "end": "13:00",
       "subject": "Geschichte",
       "room": "U11",
-      "kind": "changed"
+      "kind": "cancelled"
     }
   ],
   "Friday": [
@@ -251,7 +251,7 @@
       "end": "08:50",
       "subject": "Geschichte",
       "room": "U11",
-      "kind": null
+      "kind": "changed"
     },
     {
       "start": "08:50",
