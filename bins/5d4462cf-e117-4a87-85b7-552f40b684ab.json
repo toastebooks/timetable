@@ -40,7 +40,7 @@
       "end": "13:00",
       "subject": "Deutsch",
       "room": "204",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "13:00",
@@ -61,14 +61,14 @@
       "end": "15:15",
       "subject": "Musik",
       "room": "M3",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "15:15",
       "end": "16:00",
       "subject": "Musik",
       "room": "M3",
-      "kind": null
+      "kind": "cancelled"
     }
   ],
   "Tuesday": [
@@ -235,7 +235,7 @@
       "end": "12:15",
       "subject": "Religion",
       "room": "240",
-      "kind": "changed"
+      "kind": null
     },
     {
       "start": "12:15",
