@@ -105,7 +105,7 @@
       "end": "12:15",
       "subject": "Religion",
       "room": "241",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "12:15",
@@ -228,7 +228,7 @@
       "end": "13:00",
       "subject": "Religion",
       "room": "241",
-      "kind": "changed"
+      "kind": null
     }
   ],
   "Friday": [
@@ -244,21 +244,21 @@
       "end": "09:35",
       "subject": "Geschichte",
       "room": "U11",
-      "kind": "changed"
+      "kind": null
     },
     {
       "start": "09:50",
       "end": "10:35",
       "subject": "Mathematik",
       "room": "U11",
-      "kind": "changed"
+      "kind": null
     },
     {
       "start": "10:35",
       "end": "11:20",
       "subject": "Mathematik",
       "room": "U11",
-      "kind": "changed"
+      "kind": null
     },
     {
       "start": "11:35",
