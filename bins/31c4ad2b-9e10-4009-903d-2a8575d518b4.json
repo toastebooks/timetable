@@ -54,21 +54,21 @@
       "end": "14:30",
       "subject": "Religion",
       "room": "218",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "14:30",
       "end": "15:15",
       "subject": "Musik",
       "room": "M1",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "15:15",
       "end": "16:00",
       "subject": "Musik",
       "room": "M1",
-      "kind": null
+      "kind": "cancelled"
     }
   ],
   "Tuesday": [
@@ -228,7 +228,7 @@
       "end": "11:20",
       "subject": "Fransösisch",
       "room": "225",
-      "kind": "changed"
+      "kind": null
     },
     {
       "start": "11:35",
@@ -242,7 +242,7 @@
       "end": "13:00",
       "subject": "Geschichte",
       "room": "U11",
-      "kind": "cancelled"
+      "kind": null
     }
   ],
   "Friday": [
@@ -251,7 +251,7 @@
       "end": "08:50",
       "subject": "Geschichte",
       "room": "U11",
-      "kind": "changed"
+      "kind": null
     },
     {
       "start": "08:50",
