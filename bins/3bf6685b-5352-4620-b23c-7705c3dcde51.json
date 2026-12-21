@@ -149,7 +149,7 @@
       "end": "10:35",
       "subject": "Mathematik",
       "room": "139",
-      "kind": "cancelled"
+      "kind": null
     },
     {
       "start": "10:35",
@@ -258,7 +258,7 @@
       "end": "08:50",
       "subject": "Geschichte",
       "room": "238",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "08:50",
@@ -279,7 +279,7 @@
       "end": "11:20",
       "subject": "Mathematik",
       "room": "139",
-      "kind": null
+      "kind": "changed"
     },
     {
       "start": "11:35",
