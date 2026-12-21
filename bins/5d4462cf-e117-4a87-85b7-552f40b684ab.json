@@ -5,14 +5,14 @@
       "end": "08:50",
       "subject": "Biologie",
       "room": "BÜ",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "08:50",
       "end": "09:35",
       "subject": "Biologie",
       "room": "BÜ",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "09:50",
@@ -61,14 +61,14 @@
       "end": "15:15",
       "subject": "Musik",
       "room": "M3",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "15:15",
       "end": "16:00",
       "subject": "Musik",
       "room": "M3",
-      "kind": null
+      "kind": "cancelled"
     }
   ],
   "Tuesday": [
@@ -98,14 +98,14 @@
       "end": "11:20",
       "subject": "Chemie",
       "room": "C1",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "11:35",
       "end": "12:15",
       "subject": "Chemie",
       "room": "C1",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "12:15",
@@ -265,7 +265,7 @@
       "end": "08:50",
       "subject": "Geschichte",
       "room": "139",
-      "kind": "changed"
+      "kind": null
     },
     {
       "start": "08:50",
