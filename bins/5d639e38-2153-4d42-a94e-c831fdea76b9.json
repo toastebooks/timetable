@@ -105,7 +105,7 @@
       "end": "12:15",
       "subject": "Religion",
       "room": "241",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "12:15",
@@ -128,7 +128,7 @@
       "end": "09:35",
       "subject": "Deutsch",
       "room": "215",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "09:50",
