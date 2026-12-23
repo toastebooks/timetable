@@ -19,14 +19,14 @@
       "end": "10:35",
       "subject": "Englisch",
       "room": "138",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "10:35",
       "end": "11:20",
       "subject": "Englisch",
       "room": "138",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "11:35",
@@ -61,14 +61,14 @@
       "end": "15:15",
       "subject": "Kunst",
       "room": "K3",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "15:15",
       "end": "16:00",
       "subject": "Kunst",
       "room": "K3",
-      "kind": null
+      "kind": "cancelled"
     }
   ],
   "Tuesday": [
@@ -98,14 +98,14 @@
       "end": "11:20",
       "subject": "Mathematik",
       "room": "138",
-      "kind": "cancelled"
+      "kind": null
     },
     {
       "start": "11:35",
       "end": "12:15",
       "subject": "Mathematik",
       "room": "138",
-      "kind": "cancelled"
+      "kind": null
     },
     {
       "start": "12:15",
