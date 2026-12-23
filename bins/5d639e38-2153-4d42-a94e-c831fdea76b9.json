@@ -47,14 +47,14 @@
       "end": "13:45",
       "subject": "Sport",
       "room": "TH2",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "13:45",
       "end": "14:30",
       "subject": "Sport",
       "room": "TH2",
-      "kind": null
+      "kind": "cancelled"
     },
     {
       "start": "14:30",
@@ -77,14 +77,14 @@
       "end": "08:50",
       "subject": "Chemie",
       "room": "CÜ1",
-      "kind": "cancelled"
+      "kind": null
     },
     {
       "start": "08:50",
       "end": "09:35",
       "subject": "Chemie",
       "room": "CÜ1",
-      "kind": "cancelled"
+      "kind": null
     },
     {
       "start": "09:50",
@@ -105,7 +105,7 @@
       "end": "12:15",
       "subject": "Religion",
       "room": "241",
-      "kind": "cancelled"
+      "kind": null
     },
     {
       "start": "12:15",
